@@ -1,0 +1,16 @@
+[2026-03-12T18:22:27.985+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: titanic_ml_pipeline.handle_missing manual__2026-03-12T18:22:14.112246+00:00 [queued]>
+[2026-03-12T18:22:27.997+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: titanic_ml_pipeline.handle_missing manual__2026-03-12T18:22:14.112246+00:00 [queued]>
+[2026-03-12T18:22:27.998+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-12T18:22:28.035+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): handle_missing> on 2026-03-12 18:22:14.112246+00:00
+[2026-03-12T18:22:28.065+0000] {standard_task_runner.py:60} INFO - Started process 1051 to run task
+[2026-03-12T18:22:28.073+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'titanic_ml_pipeline', 'handle_missing', 'manual__2026-03-12T18:22:14.112246+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/titanic_pipeline.py', '--cfg-path', '/tmp/tmpvjru_8e5']
+[2026-03-12T18:22:28.081+0000] {standard_task_runner.py:88} INFO - Job 5: Subtask handle_missing
+[2026-03-12T18:22:28.194+0000] {task_command.py:423} INFO - Running <TaskInstance: titanic_ml_pipeline.handle_missing manual__2026-03-12T18:22:14.112246+00:00 [running]> on host 9e12ad5c0fbd
+[2026-03-12T18:22:28.328+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='titanic_ml_pipeline' AIRFLOW_CTX_TASK_ID='handle_missing' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T18:22:14.112246+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T18:22:14.112246+00:00'
+[2026-03-12T18:22:30.363+0000] {logging_mixin.py:188} INFO - [Missing] Age nulls remaining:      0
+[2026-03-12T18:22:30.364+0000] {logging_mixin.py:188} INFO - [Missing] Embarked nulls remaining: 0
+[2026-03-12T18:22:30.405+0000] {logging_mixin.py:188} INFO - [Missing] ✅ Missing values handled.
+[2026-03-12T18:22:30.406+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-12T18:22:30.416+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=titanic_ml_pipeline, task_id=handle_missing, execution_date=20260312T182214, start_date=20260312T182227, end_date=20260312T182230
+[2026-03-12T18:22:30.455+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-12T18:22:30.483+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

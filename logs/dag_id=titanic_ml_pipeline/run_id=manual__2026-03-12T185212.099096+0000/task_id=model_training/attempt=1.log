@@ -1,0 +1,41 @@
+[2026-03-12T18:52:29.268+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: titanic_ml_pipeline.model_training manual__2026-03-12T18:52:12.099096+00:00 [queued]>
+[2026-03-12T18:52:29.280+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: titanic_ml_pipeline.model_training manual__2026-03-12T18:52:12.099096+00:00 [queued]>
+[2026-03-12T18:52:29.281+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-12T18:52:29.344+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): model_training> on 2026-03-12 18:52:12.099096+00:00
+[2026-03-12T18:52:29.353+0000] {standard_task_runner.py:60} INFO - Started process 233 to run task
+[2026-03-12T18:52:29.357+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'titanic_ml_pipeline', 'model_training', 'manual__2026-03-12T18:52:12.099096+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/titanic_pipeline.py', '--cfg-path', '/tmp/tmp1vp05h6q']
+[2026-03-12T18:52:29.382+0000] {standard_task_runner.py:88} INFO - Job 7: Subtask model_training
+[2026-03-12T18:52:29.501+0000] {task_command.py:423} INFO - Running <TaskInstance: titanic_ml_pipeline.model_training manual__2026-03-12T18:52:12.099096+00:00 [running]> on host 2ef5983915c3
+[2026-03-12T18:52:29.703+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='titanic_ml_pipeline' AIRFLOW_CTX_TASK_ID='model_training' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T18:52:12.099096+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T18:52:12.099096+00:00'
+[2026-03-12T18:52:33.907+0000] {logging_mixin.py:188} WARNING - 2026/03/12 18:52:33 INFO mlflow.tracking.fluent: Experiment with name 'Titanic_Survival_Prediction' does not exist. Creating a new experiment.
+[2026-03-12T18:52:34.110+0000] {logging_mixin.py:188} WARNING - 2026/03/12 18:52:34 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-03-12T18:52:34.149+0000] {logging_mixin.py:188} INFO - [Training] MLflow Run ID: f785cfbca0494bfa98b4e0383b092516
+[2026-03-12T18:52:34.285+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.8/site-packages/sklearn/linear_model/_logistic.py:460 ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+[2026-03-12T18:52:34.286+0000] {logging_mixin.py:188} INFO - [Training] ✅ LogisticRegression trained successfully.
+[2026-03-12T18:52:41.524+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.8/site-packages/_distutils_hack/__init__.py:33 UserWarning: Setuptools is replacing distutils.
+[2026-03-12T18:52:41.820+0000] {logging_mixin.py:188} INFO - [Training] ✅ Model training and MLflow logging complete.
+[2026-03-12T18:52:41.821+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-12T18:52:41.832+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=titanic_ml_pipeline, task_id=model_training, execution_date=20260312T185212, start_date=20260312T185229, end_date=20260312T185241
+[2026-03-12T18:52:41.921+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-12T18:52:41.952+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

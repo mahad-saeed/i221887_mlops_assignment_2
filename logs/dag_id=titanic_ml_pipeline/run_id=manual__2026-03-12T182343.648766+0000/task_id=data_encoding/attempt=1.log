@@ -1,0 +1,23 @@
+[2026-03-12T18:23:52.006+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: titanic_ml_pipeline.data_encoding manual__2026-03-12T18:23:43.648766+00:00 [queued]>
+[2026-03-12T18:23:52.021+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: titanic_ml_pipeline.data_encoding manual__2026-03-12T18:23:43.648766+00:00 [queued]>
+[2026-03-12T18:23:52.022+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-12T18:23:52.049+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): data_encoding> on 2026-03-12 18:23:43.648766+00:00
+[2026-03-12T18:23:52.057+0000] {standard_task_runner.py:60} INFO - Started process 1171 to run task
+[2026-03-12T18:23:52.062+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'titanic_ml_pipeline', 'data_encoding', 'manual__2026-03-12T18:23:43.648766+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/titanic_pipeline.py', '--cfg-path', '/tmp/tmptrdpjnsa']
+[2026-03-12T18:23:52.065+0000] {standard_task_runner.py:88} INFO - Job 15: Subtask data_encoding
+[2026-03-12T18:23:52.133+0000] {task_command.py:423} INFO - Running <TaskInstance: titanic_ml_pipeline.data_encoding manual__2026-03-12T18:23:43.648766+00:00 [running]> on host 9e12ad5c0fbd
+[2026-03-12T18:23:52.242+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='titanic_ml_pipeline' AIRFLOW_CTX_TASK_ID='data_encoding' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T18:23:43.648766+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T18:23:43.648766+00:00'
+[2026-03-12T18:23:52.827+0000] {logging_mixin.py:188} INFO - [Encoding] Final columns: ['Survived', 'Pclass', 'Sex', 'Age', 'SibSp', 'Parch', 'Fare', 'Embarked', 'FamilySize', 'IsAlone']
+[2026-03-12T18:23:52.828+0000] {logging_mixin.py:188} INFO - [Encoding] Shape after encoding: (891, 10)
+[2026-03-12T18:23:52.842+0000] {logging_mixin.py:188} INFO - [Encoding] Sample:
+   Survived  Pclass  Sex   Age  ...     Fare  Embarked  FamilySize  IsAlone
+0         0       3    1  22.0  ...   7.2500         0           2        0
+1         1       1    0  38.0  ...  71.2833         1           2        0
+2         1       3    0  26.0  ...   7.9250         0           1        1
+
+[3 rows x 10 columns]
+[2026-03-12T18:23:52.868+0000] {logging_mixin.py:188} INFO - [Encoding] ✅ Encoding complete.
+[2026-03-12T18:23:52.869+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-12T18:23:52.879+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=titanic_ml_pipeline, task_id=data_encoding, execution_date=20260312T182343, start_date=20260312T182352, end_date=20260312T182352
+[2026-03-12T18:23:52.917+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-12T18:23:52.949+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

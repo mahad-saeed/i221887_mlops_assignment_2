@@ -1,0 +1,18 @@
+[2026-03-12T18:22:51.575+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: titanic_ml_pipeline.branch_accuracy manual__2026-03-12T18:22:14.112246+00:00 [queued]>
+[2026-03-12T18:22:51.593+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: titanic_ml_pipeline.branch_accuracy manual__2026-03-12T18:22:14.112246+00:00 [queued]>
+[2026-03-12T18:22:51.594+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-12T18:22:51.619+0000] {taskinstance.py:2191} INFO - Executing <Task(BranchPythonOperator): branch_accuracy> on 2026-03-12 18:22:14.112246+00:00
+[2026-03-12T18:22:51.627+0000] {standard_task_runner.py:60} INFO - Started process 1115 to run task
+[2026-03-12T18:22:51.632+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'titanic_ml_pipeline', 'branch_accuracy', 'manual__2026-03-12T18:22:14.112246+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/titanic_pipeline.py', '--cfg-path', '/tmp/tmpnwr_iwn4']
+[2026-03-12T18:22:51.635+0000] {standard_task_runner.py:88} INFO - Job 9: Subtask branch_accuracy
+[2026-03-12T18:22:51.697+0000] {task_command.py:423} INFO - Running <TaskInstance: titanic_ml_pipeline.branch_accuracy manual__2026-03-12T18:22:14.112246+00:00 [running]> on host 9e12ad5c0fbd
+[2026-03-12T18:22:51.780+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='titanic_ml_pipeline' AIRFLOW_CTX_TASK_ID='branch_accuracy' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T18:22:14.112246+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T18:22:14.112246+00:00'
+[2026-03-12T18:22:51.794+0000] {logging_mixin.py:188} INFO - [Branch] Accuracy = 0.8156, Threshold = 0.8
+[2026-03-12T18:22:51.795+0000] {logging_mixin.py:188} INFO - [Branch] ✅ Accuracy meets threshold → register_model
+[2026-03-12T18:22:51.795+0000] {python.py:201} INFO - Done. Returned value was: register_model
+[2026-03-12T18:22:51.796+0000] {branch.py:35} INFO - Branch into register_model
+[2026-03-12T18:22:51.796+0000] {skipmixin.py:178} INFO - Following branch register_model
+[2026-03-12T18:22:51.817+0000] {skipmixin.py:244} INFO - Skipping tasks [('reject_model', -1)]
+[2026-03-12T18:22:51.871+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=titanic_ml_pipeline, task_id=branch_accuracy, execution_date=20260312T182214, start_date=20260312T182251, end_date=20260312T182251
+[2026-03-12T18:22:51.925+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-12T18:22:51.959+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

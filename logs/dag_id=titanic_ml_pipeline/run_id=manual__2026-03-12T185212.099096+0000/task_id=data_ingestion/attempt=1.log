@@ -1,0 +1,19 @@
+[2026-03-12T18:52:14.540+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: titanic_ml_pipeline.data_ingestion manual__2026-03-12T18:52:12.099096+00:00 [queued]>
+[2026-03-12T18:52:14.577+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: titanic_ml_pipeline.data_ingestion manual__2026-03-12T18:52:12.099096+00:00 [queued]>
+[2026-03-12T18:52:14.578+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-12T18:52:14.605+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): data_ingestion> on 2026-03-12 18:52:12.099096+00:00
+[2026-03-12T18:52:14.612+0000] {standard_task_runner.py:60} INFO - Started process 213 to run task
+[2026-03-12T18:52:14.635+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'titanic_ml_pipeline', 'data_ingestion', 'manual__2026-03-12T18:52:12.099096+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/titanic_pipeline.py', '--cfg-path', '/tmp/tmp3miuy78z']
+[2026-03-12T18:52:14.653+0000] {standard_task_runner.py:88} INFO - Job 2: Subtask data_ingestion
+[2026-03-12T18:52:14.853+0000] {task_command.py:423} INFO - Running <TaskInstance: titanic_ml_pipeline.data_ingestion manual__2026-03-12T18:52:12.099096+00:00 [running]> on host 2ef5983915c3
+[2026-03-12T18:52:15.029+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='titanic_ml_pipeline' AIRFLOW_CTX_TASK_ID='data_ingestion' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T18:52:12.099096+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T18:52:12.099096+00:00'
+[2026-03-12T18:52:19.416+0000] {logging_mixin.py:188} INFO - [Ingestion] Loading dataset from: /opt/***/data/Titanic-Dataset.csv
+[2026-03-12T18:52:19.500+0000] {logging_mixin.py:188} INFO - [Ingestion] Dataset shape: (891, 12)
+[2026-03-12T18:52:19.502+0000] {logging_mixin.py:188} INFO - [Ingestion] Columns: ['PassengerId', 'Survived', 'Pclass', 'Name', 'Sex', 'Age', 'SibSp', 'Parch', 'Ticket', 'Fare', 'Cabin', 'Embarked']
+[2026-03-12T18:52:19.513+0000] {logging_mixin.py:188} INFO - [Ingestion] Missing values:
+{'Age': 177, 'Cabin': 687, 'Embarked': 2}
+[2026-03-12T18:52:19.641+0000] {logging_mixin.py:188} INFO - [Ingestion] ✅ Data ingestion complete.
+[2026-03-12T18:52:19.642+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-12T18:52:19.660+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=titanic_ml_pipeline, task_id=data_ingestion, execution_date=20260312T185212, start_date=20260312T185214, end_date=20260312T185219
+[2026-03-12T18:52:19.738+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-12T18:52:19.779+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

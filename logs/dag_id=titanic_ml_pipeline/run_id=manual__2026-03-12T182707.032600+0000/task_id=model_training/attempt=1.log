@@ -1,0 +1,35 @@
+[2026-03-12T18:27:16.272+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: titanic_ml_pipeline.model_training manual__2026-03-12T18:27:07.032600+00:00 [queued]>
+[2026-03-12T18:27:16.282+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: titanic_ml_pipeline.model_training manual__2026-03-12T18:27:07.032600+00:00 [queued]>
+[2026-03-12T18:27:16.283+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-03-12T18:27:16.299+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): model_training> on 2026-03-12 18:27:07.032600+00:00
+[2026-03-12T18:27:16.306+0000] {standard_task_runner.py:60} INFO - Started process 1370 to run task
+[2026-03-12T18:27:16.310+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'titanic_ml_pipeline', 'model_training', 'manual__2026-03-12T18:27:07.032600+00:00', '--job-id', '25', '--raw', '--subdir', 'DAGS_FOLDER/titanic_pipeline.py', '--cfg-path', '/tmp/tmpgxtvvn8i']
+[2026-03-12T18:27:16.313+0000] {standard_task_runner.py:88} INFO - Job 25: Subtask model_training
+[2026-03-12T18:27:16.376+0000] {task_command.py:423} INFO - Running <TaskInstance: titanic_ml_pipeline.model_training manual__2026-03-12T18:27:07.032600+00:00 [running]> on host 9e12ad5c0fbd
+[2026-03-12T18:27:16.467+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='student' AIRFLOW_CTX_DAG_ID='titanic_ml_pipeline' AIRFLOW_CTX_TASK_ID='model_training' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T18:27:07.032600+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T18:27:07.032600+00:00'
+[2026-03-12T18:27:18.061+0000] {logging_mixin.py:188} WARNING - 2026/03/12 18:27:18 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-03-12T18:27:18.114+0000] {logging_mixin.py:188} INFO - [Training] MLflow Run ID: 1628540efe8b4448bb0c2d89d64e813e
+[2026-03-12T18:27:18.377+0000] {logging_mixin.py:188} INFO - [Training] ✅ RandomForest trained successfully.
+[2026-03-12T18:27:22.382+0000] {logging_mixin.py:188} WARNING - 2026/03/12 18:27:22 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+[2026-03-12T18:27:22.573+0000] {logging_mixin.py:188} WARNING - 2026/03/12 18:27:22 INFO mlflow.tracking._tracking_service.client: 🏃 View run victorious-toad-148 at: http://mlflow:5000/#/experiments/206563518954523680/runs/1628540efe8b4448bb0c2d89d64e813e.
+[2026-03-12T18:27:22.574+0000] {logging_mixin.py:188} WARNING - 2026/03/12 18:27:22 INFO mlflow.tracking._tracking_service.client: 🧪 View experiment at: http://mlflow:5000/#/experiments/206563518954523680.
+[2026-03-12T18:27:22.648+0000] {logging_mixin.py:188} INFO - [Training] ✅ Model training and MLflow logging complete.
+[2026-03-12T18:27:22.650+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-12T18:27:22.661+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=titanic_ml_pipeline, task_id=model_training, execution_date=20260312T182707, start_date=20260312T182716, end_date=20260312T182722
+[2026-03-12T18:27:22.740+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-12T18:27:22.774+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
